@@ -2,177 +2,408 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#bfeaf7" />
   <title>Kebijakan Privasi - Kurir Kube</title>
   <style>
+    @font-face {
+      font-family: "Baloo Kube";
+      src: url("data:font/woff2;base64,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") format("woff2");
+      font-weight: 700;
+      font-display: swap;
+    }
     :root {
-      --bg-top: #e8f4f8;
-      --bg-bottom: #cfe7ef;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0284a8;
-      --border: #cbd5e1;
+      color-scheme: light;
+      --teks: #0b2230;
+      --redup: #27475a;
+      --tautan: #06506c;
+      --kuning: #ffc51f;
+      --kaca: rgba(255, 255, 255, 0.64);
+      --kaca-tepi: rgba(255, 255, 255, 0.85);
+      --garis: rgba(11, 34, 48, 0.13);
+      --gelap: rgba(9, 32, 48, 0.86);
+      --blur: blur(22px) saturate(1.5);
+      --judul: "Baloo Kube", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
+      min-height: 100vh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--text);
-      background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+      font-size: 1rem;
       line-height: 1.65;
-      padding: 24px 16px 48px;
+      color: var(--teks);
+      background: #8fd6ec;
     }
-    .container {
-      max-width: 820px;
+
+    /* Latar: kubus es yang diam, panel kaca bergeser di atasnya */
+    .latar {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background: linear-gradient(165deg, #d8f4fc 0%, #8fdaf0 38%, #37a9cf 72%, #1b7ea6 100%);
+    }
+    .latar svg { position: absolute; display: block; }
+    .matahari {
+      position: absolute;
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      background: var(--kuning);
+      top: -130px; right: max(-120px, calc(50% - 660px));
+    }
+    .k1 { width: 340px; top: 60px; right: max(-130px, calc(50% - 700px)); transform: rotate(9deg); }
+    .k2 { width: 250px; top: 42%; left: max(-120px, calc(50% - 690px)); transform: rotate(-12deg); }
+    .k3 { width: 430px; bottom: -130px; right: max(-170px, calc(50% - 640px)); transform: rotate(-7deg); }
+    .k4 { width: 130px; top: 15%; left: calc(50% - 250px); transform: rotate(16deg); filter: blur(3px); opacity: 0.85; }
+    .k5 { width: 170px; bottom: 7%; left: calc(50% - 330px); transform: rotate(20deg); filter: blur(2px); opacity: 0.9; }
+
+    /* Bahan kaca */
+    .kaca {
+      background: linear-gradient(150deg, rgba(255, 255, 255, 0.78), var(--kaca) 45%, rgba(255, 255, 255, 0.58));
+      -webkit-backdrop-filter: var(--blur);
+      backdrop-filter: var(--blur);
+      border: 1px solid var(--kaca-tepi);
+      border-radius: 24px;
+      box-shadow:
+        inset 0 1px 0 #fff,
+        inset 0 -1px 0 rgba(255, 255, 255, 0.35),
+        0 18px 40px -18px rgba(6, 54, 78, 0.45);
+    }
+
+    .halaman {
+      width: 100%;
+      max-width: 1080px;
       margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 32px 28px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      padding: 40px 20px 64px;
+      display: grid;
+      grid-template-columns: 232px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
     }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 1.75rem;
-      color: #0b2230;
+    .kepala {
+      grid-column: 1 / -1;
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: 124px minmax(0, 1fr);
+      gap: 12px 32px;
+      align-items: center;
     }
-    .meta {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #e2e8f0;
+    .kepala > svg {
+      width: 124px; height: 124px;
+      display: block;
+      border-radius: 28px;
+      box-shadow: 0 14px 28px -12px rgba(6, 40, 60, 0.6);
     }
-    h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.15rem;
-      color: var(--accent);
+    h1, h2 { font-family: var(--judul); font-weight: 700; text-wrap: balance; }
+    h1 { margin: 0 0 10px; font-size: clamp(1.75rem, 1.2rem + 2.3vw, 2.7rem); line-height: 1.12; }
+    .meta { color: var(--redup); font-size: 0.95rem; }
+    .meta strong { color: var(--teks); }
+    .pembuka {
+      grid-column: 1 / -1;
+      margin: 14px 0 0;
+      padding-top: 22px;
+      border-top: 1px solid var(--garis);
+      padding-right: max(0px, calc(100% - 78ch));
     }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 16px;
+
+    /* Daftar isi */
+    .isi { position: sticky; top: 20px; padding: 12px; }
+    .isi ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+    .isi a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 6px 14px;
+      border-radius: 14px;
+      color: var(--teks);
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
     }
-    li { margin-bottom: 6px; }
-    .callout {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-top: 12px;
-      font-size: 0.95rem;
+    .isi a:hover { background: rgba(255, 255, 255, 0.7); }
+    .isi a[aria-current] { background: #0b2230; color: #fff; }
+
+    .bagian { display: grid; gap: 20px; min-width: 0; }
+    section { padding: 28px 32px 30px; scroll-margin-top: 20px; }
+    section > :last-child { margin-bottom: 0; }
+    h2 { margin: 0 0 12px; font-size: 1.42rem; line-height: 1.25; }
+    p { margin: 0 0 14px; }
+    section > p { max-width: 70ch; }
+
+    .rincian { list-style: none; margin: 0; padding: 0; }
+    .rincian li {
+      display: grid;
+      grid-template-columns: 196px minmax(0, 1fr);
+      gap: 4px 24px;
+      padding: 13px 0;
+      border-top: 1px solid var(--garis);
     }
-    a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    footer {
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid #e2e8f0;
-      font-size: 0.88rem;
-      color: var(--muted);
+    .rincian li:last-child { padding-bottom: 0; }
+    .rincian strong { line-height: 1.5; }
+    .poin { margin: 0; padding: 0; list-style: none; }
+    .poin li { position: relative; padding-left: 30px; margin-bottom: 10px; }
+    .poin li::before {
+      content: "";
+      position: absolute;
+      left: 2px; top: 0.3em;
+      width: 16px; height: 18px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18'%3E%3Cpath fill='%230b2230' d='M8 0l8 4.5v9L8 18l-8-4.5v-9z'/%3E%3Cpath fill='%23fff' d='M8 1.5l6 3.4-6 3.4-6-3.4z'/%3E%3Cpath fill='%238be7fb' d='M1.4 6.1l6 3.4v6.7l-6-3.4z'/%3E%3Cpath fill='%2338bedf' d='M14.6 6.1l-6 3.4v6.7l6-3.4z'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    code {
+      font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", Menlo, monospace;
+      font-size: 0.86em;
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.72);
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--tautan); font-weight: 600; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #0b2230; outline-offset: 3px; }
+
+    /* Bagian hapus data: kaca gelap supaya paling mudah ditemukan */
+    .kaca.hapus {
+      color: #eef9fd;
+      background: linear-gradient(150deg, rgba(16, 52, 74, 0.86), var(--gelap));
+      -webkit-backdrop-filter: blur(22px) saturate(0.7);
+      backdrop-filter: blur(22px) saturate(0.7);
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 18px 40px -18px rgba(6, 34, 50, 0.7);
+    }
+    .hapus ul { margin: 14px 0 16px; }
+    .hapus a { color: var(--kuning); }
+    .hapus :focus-visible { outline-color: var(--kuning); }
+
+    footer { padding: 18px 32px; font-size: 0.92rem; color: var(--redup); }
+
+    @media (max-width: 860px) {
+      .halaman { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 20px 14px 40px; }
+      .kepala { grid-template-columns: 76px minmax(0, 1fr); gap: 10px 18px; padding: 24px 22px; }
+      .kepala > svg { width: 76px; height: 76px; border-radius: 18px; }
+      .kepala h1 { margin: 0; }
+      .judul { display: contents; }
+      .meta { grid-column: 1 / -1; margin-top: 6px; }
+      .pembuka { margin-top: 6px; padding-top: 16px; }
+      .isi { top: 8px; z-index: 2; padding: 5px; border-radius: 20px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+      .isi::-webkit-scrollbar { display: none; }
+      .isi ul { display: flex; width: max-content; }
+      .isi a { white-space: nowrap; }
+      .bagian { gap: 14px; }
+      section { padding: 22px 22px 24px; scroll-margin-top: 78px; }
+      .rincian li { grid-template-columns: minmax(0, 1fr); }
+      footer { padding: 16px 22px; }
+      .matahari { width: 260px; height: 260px; top: -90px; right: -70px; }
+      .k1 { width: 210px; top: 40px; right: -80px; }
+      .k2 { width: 190px; left: -80px; }
+      .k3 { width: 280px; bottom: -60px; right: -90px; }
+      .k4 { left: 18%; }
+      .k5 { left: 5%; }
+    }
+
+    /* Peramban lama dan pengaturan aksesibilitas: panel dibuat hampir pekat */
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .kaca { background: rgba(244, 251, 254, 0.94); }
+      .kaca.hapus { background: #0d2c40; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .kaca, .kaca.hapus { background: #f4fbfe; -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .kaca.hapus { background: #0d2c40; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      .latar, .isi { display: none; }
+      body { background: #fff; }
+      .halaman { display: block; padding: 0; }
+      .kaca, .kaca.hapus { background: none; color: #000; border: 0; box-shadow: none; padding: 0 0 16px; -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .hapus a { color: #000; }
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <h1>Kebijakan Privasi — Aplikasi Kurir Kube</h1>
-    <div class="meta">
-      Pengelola: <strong>Pabrik Es Kube Banyumas</strong> &bull;
-      Lokasi: Purwokerto, Kabupaten Banyumas, Jawa Tengah, Indonesia &bull;
-      Terakhir diperbarui: <strong>31 Desember 2026</strong>
-    </div>
+  <div class="latar" aria-hidden="true">
+    <div class="matahari"></div>
+    <svg width="0" height="0"><defs>
+      <symbol id="es" viewBox="0 0 200 230">
+        <path fill="#fff" fill-opacity=".95" d="M100 3l94 54-94 54L6 57z"/>
+        <path fill="#a9eefc" fill-opacity=".92" d="M3 64l94 54v109L3 173z"/>
+        <path fill="#2fb4d8" fill-opacity=".92" d="M197 64l-94 54v109l94-54z"/>
+        <path fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M23 98v32l34 20"/>
+        <path fill="none" stroke="#8be7fb" stroke-width="10" stroke-linecap="round" d="M142 132l32-18"/>
+      </symbol>
+    </defs></svg>
+    <svg class="k1" viewBox="0 0 200 230"><use href="#es"/></svg>
+    <svg class="k2" viewBox="0 0 200 230"><use href="#es"/></svg>
+    <svg class="k3" viewBox="0 0 200 230"><use href="#es"/></svg>
+    <svg class="k4" viewBox="0 0 200 230"><use href="#es"/></svg>
+    <svg class="k5" viewBox="0 0 200 230"><use href="#es"/></svg>
+  </div>
 
-    <p>
-      Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>Kurir Kube</strong>
-      mengumpulkan, menggunakan, menyimpan, dan melindungi informasi Anda saat menggunakan
-      aplikasi kurir operasional kami. Dengan masuk atau menggunakan aplikasi ini, Anda
-      menyetujui praktik pengelolaan data yang diuraikan di bawah ini.
-    </p>
+  <main class="halaman">
+    <header class="kepala kaca">
+      <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" role="img" aria-label="Logo Kurir Kube"><defs><clipPath id="logo-sudut"><rect width="1024" height="1024" rx="232"/></clipPath></defs><g clip-path="url(#logo-sudut)"><defs><clipPath id="logo-disc"><path d="M0 0H1024V512H952A440 440 0 0 1 72 512H0Z"/></clipPath></defs><rect id="logo-latar" width="1024" height="1024" fill="#111828"/><g id="logo-gambar"><circle cx="512" cy="512" r="440" fill="#FFC51F"/><g clip-path="url(#logo-disc)" stroke="#111828" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"><path d="M404 548C330 560 262 588 232 660C206 724 190 800 186 960H838C834 800 818 724 792 660C762 588 694 560 620 548Z" fill="#E8262C"/><path d="M296 676C282 712 276 742 274 780M728 676C742 712 748 742 750 780" fill="none" stroke-width="16"/><path d="M404 548C330 560 262 588 232 660C206 724 190 800 186 960M838 960C834 800 818 724 792 660C762 588 694 560 620 548" fill="none"/><path d="M398 540L372 600L470 640L512 590L554 640L652 600L626 540Z" fill="#B3141F"/></g><g transform="translate(0 -16) rotate(-5 512 420)" stroke="#111828" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="346" cy="424" rx="36" ry="44" fill="#FFD3B0"/><ellipse cx="678" cy="424" rx="36" ry="44" fill="#FFD3B0"/><path d="M352 330V430C352 520 424 574 512 574S672 520 672 430V330Z" fill="#FFD3B0"/><path d="M352 330H400C400 366 388 392 362 408H352ZM672 330H624C624 366 636 392 662 408H672Z" fill="#111828" stroke="none"/><ellipse cx="414" cy="478" rx="32" ry="20" fill="#FF9C86" stroke="none"/><ellipse cx="610" cy="478" rx="32" ry="20" fill="#FF9C86" stroke="none"/><ellipse cx="448" cy="424" rx="19" ry="27" fill="#111828" stroke="none"/><ellipse cx="576" cy="424" rx="19" ry="27" fill="#111828" stroke="none"/><circle cx="455" cy="414" r="7.5" fill="#fff" stroke="none"/><circle cx="583" cy="414" r="7.5" fill="#fff" stroke="none"/><path d="M462 474H562C560 514 540 532 512 532S464 514 462 474Z" fill="#fff" stroke-width="16"/><path d="M338 342C330 212 406 146 512 146S694 212 686 342Z" fill="#E8262C"/><path d="M686 342C694 212 618 146 512 146C586 176 614 240 610 342Z" fill="#B3141F" stroke="none"/><path d="M338 342C330 212 406 146 512 146S694 212 686 342" fill="none"/><path d="M310 352C330 300 420 284 512 284S694 300 714 352C722 376 700 386 680 378C630 358 574 350 512 350S394 358 344 378C324 386 302 376 310 352Z" fill="#B3141F"/><g stroke="none"><path d="M512 170L556 195L512 220L468 195Z" fill="#fff"/><path d="M466 203L508 227V272L466 249Z" fill="#8BE7FB"/><path d="M558 203L516 227V272L558 249Z" fill="#38BEDF"/></g></g><path d="M330 900H694L720 960H300Z" fill="#111828"/><g id="logo-manset" stroke="#111828" stroke-width="20" stroke-linejoin="round" fill="#B3141F"><path d="M206 790L300 764L330 884L262 916Q214 880 206 790Z"/></g><use xlink:href="#logo-manset" href="#logo-manset" transform="matrix(-1 0 0 1 1024 0)"/><g transform="translate(512 766) scale(.9) translate(-512 -741)" stroke-linejoin="round"><path d="M512 524L700 632V850L512 958L324 850V632Z" fill="#111828" stroke="#111828" stroke-width="40"/><path d="M512 524L696 630L512 736L328 630Z" fill="#fff"/><path d="M324 646L501 748V952L324 850Z" fill="#8BE7FB"/><path d="M700 646L523 748V952L700 850Z" fill="#38BEDF"/><path d="M362 690V712L432 752" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><path d="M600 748L662 712" fill="none" stroke="#8BE7FB" stroke-width="22" stroke-linecap="round"/></g><g id="logo-tangan" transform="translate(-6 0) rotate(14 340 850)"><g fill="#111828"><rect x="272" y="768" width="146" height="84" rx="42"/><rect x="272" y="810" width="158" height="84" rx="42"/><rect x="272" y="852" width="142" height="84" rx="42"/><rect x="272" y="780" width="90" height="150" rx="40"/></g><g fill="#fff"><rect x="291" y="787" width="108" height="46" rx="23"/><rect x="291" y="829" width="120" height="46" rx="23"/><rect x="291" y="871" width="104" height="46" rx="23"/><rect x="291" y="790" width="70" height="124" rx="24"/></g><path d="M352 831H392M352 873H392" stroke="#111828" stroke-width="13" stroke-linecap="round"/></g><use xlink:href="#logo-tangan" href="#logo-tangan" transform="matrix(-1 0 0 1 1024 0)"/></g></g></svg>
+      <div class="judul">
+        <h1>Kebijakan Privasi — Aplikasi Kurir Kube</h1>
+        <div class="meta">
+          Pengelola: <strong>Pabrik Es Kube Banyumas</strong> &bull;
+          Lokasi: Purwokerto, Kabupaten Banyumas, Jawa Tengah, Indonesia &bull;
+          Terakhir diperbarui: <strong>31 Desember 2026</strong>
+        </div>
+      </div>
+      <p class="pembuka">
+        Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>Kurir Kube</strong>
+        mengumpulkan, menggunakan, menyimpan, dan melindungi informasi Anda saat menggunakan
+        aplikasi kurir operasional kami. Dengan masuk atau menggunakan aplikasi ini, Anda
+        menyetujui praktik pengelolaan data yang diuraikan di bawah ini.
+      </p>
+    </header>
 
-    <h2>1. Data yang Kami Kumpulkan</h2>
-    <ul>
-      <li><strong>Identitas &amp; Akun:</strong> Nama lengkap, alamat email, kata sandi (terenkripsi oleh sistem autentikasi), kode kurir, serta foto profil kurir.</li>
-      <li><strong>Kontak &amp; Domisili:</strong> Nomor WhatsApp dan alamat tempat tinggal kurir.</li>
-      <li><strong>Operasional Kendaraan:</strong> Jenis kendaraan, nomor plat, kapasitas muatan (<code>vehicle_capacity</code>), wilayah kerja, dan status bertugas (<em>On-Duty / Off-Duty</em>).</li>
-      <li><strong>Bukti Pengantaran &amp; Media:</strong> Foto bukti serah terima barang (<em>Proof of Delivery</em> / PoD), foto bukti penerimaan uang tunai (COD / pelunasan tempo), nama penerima, catatan pengantaran, serta gambar avatar (dikonversi ke format <code>.svg</code> sebelum diunggah).</li>
-      <li><strong>Lokasi &amp; Navigasi:</strong> Data koordinat tujuan pengantaran dan akses lokasi perangkat saat fitur peta/rute digunakan.</li>
-      <li><strong>Data Keuangan &amp; Pencairan Komisi:</strong> Catatan komisi pengantaran, riwayat saldo dompet, riwayat penarikan dana, serta detail rekening bank kurir (nama bank, nomor rekening, dan nama pemilik rekening).</li>
-      <li><strong>Komunikasi &amp; Notifikasi:</strong> Isi pesan chat operasional antara kurir dan admin/pelanggan serta riwayat notifikasi tugas dan sistem.</li>
-    </ul>
-
-    <h2>2. Izin Perangkat yang Diminta</h2>
-    <ul>
-      <li><strong>Kamera (<code>CAMERA</code>):</strong> Untuk memotret secara langsung bukti penyerahan es batu (PoD), bukti uang tunai COD, dan foto profil kurir.</li>
-      <li><strong>Galeri / Pemilih Media:</strong> Hanya saat kurir secara sukarela memilih gambar dari perangkat untuk diunggah sebagai bukti pengantaran atau foto profil.</li>
-      <li><strong>Lokasi:</strong> Digunakan untuk menampilkan rute dan mengarahkan navigasi pengantaran ke alamat pelanggan.</li>
-      <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>):</strong> Untuk mengirim peringatan tugas baru, perubahan metode pembayaran oleh konsumen, verifikasi rekening, serta status pencairan dana.</li>
-    </ul>
-
-    <h2>3. Tujuan Penggunaan Data</h2>
-    <ul>
-      <li>Mengelola autentikasi akun kurir dan memverifikasi hak akses operasional.</li>
-      <li>Menugaskan, melacak, dan menyelesaikan proses pengantaran es batu kepada pelanggan.</li>
-      <li>Memvalidasi pembayaran pesanan (Full, DP, COD Tunai, dan Tempo) serta mencegah sengketa serah terima.</li>
-      <li>Menghitung komisi kurir dan memproses pencairan dana ke rekening bank yang terdaftar.</li>
-      <li>Memberikan dukungan operasional dan pemberitahuan penting terkait tugas maupun akun.</li>
-    </ul>
-
-    <h2>4. Layanan Pihak Ketiga &amp; Penyimpanan Data</h2>
-    <p>
-      Aplikasi Kurir Kube tidak menjual atau menyewakan data pribadi Anda kepada pihak ketiga
-      maupun menayangkan iklan. Untuk mendukung fungsionalitas inti, kami menggunakan layanan berikut:
-    </p>
-    <ul>
-      <li><strong>Supabase:</strong> Digunakan untuk autentikasi akun, database PostgreSQL, dan penyimpanan berkas foto bukti pengantaran serta foto profil.</li>
-      <li><strong>Penyedia Layanan Masuk (jika dipilih):</strong> Google Sign-In atau Apple Sign-In untuk proses login.</li>
-      <li><strong>Layanan Peta &amp; Navigasi:</strong> Untuk menampilkan titik lokasi dan petunjuk arah menuju alamat pelanggan.</li>
-      <li><strong>Layanan Notifikasi Android:</strong> Untuk menampilkan pemberitahuan dan lencana jumlah notifikasi pada perangkat.</li>
-    </ul>
-
-    <h2>5. Keamanan &amp; Retensi Data</h2>
-    <p>
-      Seluruh komunikasi data antara aplikasi Kurir Kube dan server Supabase dilakukan melalui
-      koneksi terenkripsi (HTTPS/TLS). Data riwayat pengantaran, bukti serah terima, dan catatan
-      keuangan disimpan selama akun kurir aktif atau selama diperlukan untuk kepentingan audit
-      operasional dan kewajiban administrasi usaha.
-    </p>
-
-    <h2 id="hapus-data">6. Hak Pengguna &amp; Permintaan Penghapusan Akun / Data</h2>
-    <div class="callout">
-      Anda berhak meminta akses, perbaikan, atau <strong>penghapusan akun beserta seluruh data pribadi Anda</strong> kapan saja dengan cara:
+    <nav class="isi kaca" aria-label="Daftar isi">
       <ul>
-        <li>Membuka menu <strong>Profil &rarr; Kebijakan Privasi &amp; Data &rarr; Ajukan Penghapusan Akun</strong> di dalam aplikasi Kurir Kube, atau</li>
-        <li>Mengirim email ke <a href="mailto:adminkube@gmail.com">adminkube@gmail.com</a> dengan subjek <strong>"Permintaan Hapus Akun Kurir Kube"</strong> sambil mencantumkan email terdaftar dan nama lengkap kurir.</li>
+        <li><a href="#data">Data dikumpulkan</a></li>
+        <li><a href="#izin">Izin perangkat</a></li>
+        <li><a href="#tujuan">Tujuan penggunaan</a></li>
+        <li><a href="#pihak-ketiga">Pihak ketiga</a></li>
+        <li><a href="#keamanan">Keamanan</a></li>
+        <li><a href="#hapus-data">Hapus akun</a></li>
+        <li><a href="#anak">Privasi anak</a></li>
+        <li><a href="#perubahan">Perubahan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
       </ul>
-      Permintaan penghapusan akan diverifikasi dan diproses oleh Admin maksimal dalam <strong>7 hari kerja</strong> (kecuali catatan transaksi keuangan yang wajib disimpan sementara untuk keperluan pembukuan dan audit).
+    </nav>
+
+    <div class="bagian">
+      <section id="data" class="kaca">
+        <h2>1. Data yang Kami Kumpulkan</h2>
+        <ul class="rincian">
+          <li><strong>Identitas &amp; Akun:</strong> <span>Nama lengkap, alamat email, kata sandi (terenkripsi oleh sistem autentikasi), kode kurir, serta foto profil kurir.</span></li>
+          <li><strong>Kontak &amp; Domisili:</strong> <span>Nomor WhatsApp dan alamat tempat tinggal kurir.</span></li>
+          <li><strong>Operasional Kendaraan:</strong> <span>Jenis kendaraan, nomor plat, kapasitas muatan (<code>vehicle_capacity</code>), wilayah kerja, dan status bertugas (<em>On-Duty / Off-Duty</em>).</span></li>
+          <li><strong>Bukti Pengantaran &amp; Media:</strong> <span>Foto bukti serah terima barang (<em>Proof of Delivery</em> / PoD), foto bukti penerimaan uang tunai (COD / pelunasan tempo), nama penerima, catatan pengantaran, serta gambar avatar (dikonversi ke format <code>.svg</code> sebelum diunggah).</span></li>
+          <li><strong>Lokasi &amp; Navigasi:</strong> <span>Data koordinat tujuan pengantaran dan akses lokasi perangkat saat fitur peta/rute digunakan.</span></li>
+          <li><strong>Data Keuangan &amp; Pencairan Komisi:</strong> <span>Catatan komisi pengantaran, riwayat saldo dompet, riwayat penarikan dana, serta detail rekening bank kurir (nama bank, nomor rekening, dan nama pemilik rekening).</span></li>
+          <li><strong>Komunikasi &amp; Notifikasi:</strong> <span>Isi pesan chat operasional antara kurir dan admin/pelanggan serta riwayat notifikasi tugas dan sistem.</span></li>
+        </ul>
+      </section>
+
+      <section id="izin" class="kaca">
+        <h2>2. Izin Perangkat yang Diminta</h2>
+        <ul class="rincian">
+          <li><strong>Kamera (<code>CAMERA</code>):</strong> <span>Untuk memotret secara langsung bukti penyerahan es batu (PoD), bukti uang tunai COD, dan foto profil kurir.</span></li>
+          <li><strong>Galeri / Pemilih Media:</strong> <span>Hanya saat kurir secara sukarela memilih gambar dari perangkat untuk diunggah sebagai bukti pengantaran atau foto profil.</span></li>
+          <li><strong>Lokasi:</strong> <span>Digunakan untuk menampilkan rute dan mengarahkan navigasi pengantaran ke alamat pelanggan.</span></li>
+          <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>):</strong> <span>Untuk mengirim peringatan tugas baru, perubahan metode pembayaran oleh konsumen, verifikasi rekening, serta status pencairan dana.</span></li>
+        </ul>
+      </section>
+
+      <section id="tujuan" class="kaca">
+        <h2>3. Tujuan Penggunaan Data</h2>
+        <ul class="poin">
+          <li>Mengelola autentikasi akun kurir dan memverifikasi hak akses operasional.</li>
+          <li>Menugaskan, melacak, dan menyelesaikan proses pengantaran es batu kepada pelanggan.</li>
+          <li>Memvalidasi pembayaran pesanan (Full, DP, COD Tunai, dan Tempo) serta mencegah sengketa serah terima.</li>
+          <li>Menghitung komisi kurir dan memproses pencairan dana ke rekening bank yang terdaftar.</li>
+          <li>Memberikan dukungan operasional dan pemberitahuan penting terkait tugas maupun akun.</li>
+        </ul>
+      </section>
+
+      <section id="pihak-ketiga" class="kaca">
+        <h2>4. Layanan Pihak Ketiga &amp; Penyimpanan Data</h2>
+        <p>
+          Aplikasi Kurir Kube tidak menjual atau menyewakan data pribadi Anda kepada pihak ketiga
+          maupun menayangkan iklan. Untuk mendukung fungsionalitas inti, kami menggunakan layanan berikut:
+        </p>
+        <ul class="rincian">
+          <li><strong>Supabase:</strong> <span>Digunakan untuk autentikasi akun, database PostgreSQL, dan penyimpanan berkas foto bukti pengantaran serta foto profil.</span></li>
+          <li><strong>Penyedia Layanan Masuk (jika dipilih):</strong> <span>Google Sign-In atau Apple Sign-In untuk proses login.</span></li>
+          <li><strong>Layanan Peta &amp; Navigasi:</strong> <span>Untuk menampilkan titik lokasi dan petunjuk arah menuju alamat pelanggan.</span></li>
+          <li><strong>Layanan Notifikasi Android:</strong> <span>Untuk menampilkan pemberitahuan dan lencana jumlah notifikasi pada perangkat.</span></li>
+        </ul>
+      </section>
+
+      <section id="keamanan" class="kaca">
+        <h2>5. Keamanan &amp; Retensi Data</h2>
+        <p>
+          Seluruh komunikasi data antara aplikasi Kurir Kube dan server Supabase dilakukan melalui
+          koneksi terenkripsi (HTTPS/TLS). Data riwayat pengantaran, bukti serah terima, dan catatan
+          keuangan disimpan selama akun kurir aktif atau selama diperlukan untuk kepentingan audit
+          operasional dan kewajiban administrasi usaha.
+        </p>
+      </section>
+
+      <section id="hapus-data" class="kaca hapus">
+        <h2>6. Hak Pengguna &amp; Permintaan Penghapusan Akun / Data</h2>
+        <div>
+          Anda berhak meminta akses, perbaikan, atau <strong>penghapusan akun beserta seluruh data pribadi Anda</strong> kapan saja dengan cara:
+          <ul class="poin">
+            <li>Membuka menu <strong>Profil &rarr; Kebijakan Privasi &amp; Data &rarr; Ajukan Penghapusan Akun</strong> di dalam aplikasi Kurir Kube, atau</li>
+            <li>Mengirim email ke <a href="mailto:adminkube@gmail.com?subject=Permintaan%20Hapus%20Akun%20Kurir%20Kube">adminkube@gmail.com</a> dengan subjek <strong>"Permintaan Hapus Akun Kurir Kube"</strong> sambil mencantumkan email terdaftar dan nama lengkap kurir.</li>
+          </ul>
+          Permintaan penghapusan akan diverifikasi dan diproses oleh Admin maksimal dalam <strong>7 hari kerja</strong> (kecuali catatan transaksi keuangan yang wajib disimpan sementara untuk keperluan pembukuan dan audit).
+        </div>
+      </section>
+
+      <section id="anak" class="kaca">
+        <h2>7. Privasi Anak</h2>
+        <p>
+          Aplikasi ini ditujukan khusus untuk operasional kurir dewasa (berusia minimal 18 tahun)
+          dan tidak ditujukan bagi anak-anak di bawah usia 13 tahun.
+        </p>
+      </section>
+
+      <section id="perubahan" class="kaca">
+        <h2>8. Perubahan Kebijakan Privasi</h2>
+        <p>
+          Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu seiring perubahan fitur atau
+          peraturan yang berlaku. Setiap perubahan akan diperbarui pada halaman ini beserta tanggal
+          pembaruan terbarunya.
+        </p>
+      </section>
+
+      <section id="kontak" class="kaca">
+        <h2>9. Kontak Developer &amp; Pengelola</h2>
+        <ul class="rincian">
+          <li><strong>Nama Aplikasi:</strong> <span>Kurir Kube</span></li>
+          <li><strong>Pengelola:</strong> <span>Pabrik Es Kube Banyumas</span></li>
+          <li><strong>Alamat:</strong> <span>Purwokerto, Kabupaten Banyumas, Jawa Tengah, Indonesia</span></li>
+          <li><strong>Email:</strong> <span><a href="mailto:adminkube@gmail.com">adminkube@gmail.com</a></span></li>
+          <li><strong>WhatsApp Admin:</strong> <span><a href="https://wa.me/6288232002514">+62 882-3200-2514</a></span></li>
+        </ul>
+      </section>
+
+      <footer class="kaca">
+        &copy; 2026 Kube — Pabrik Es Kube Banyumas. Seluruh hak cipta dilindungi.
+      </footer>
     </div>
-
-    <h2>7. Privasi Anak</h2>
-    <p>
-      Aplikasi ini ditujukan khusus untuk operasional kurir dewasa (berusia minimal 18 tahun)
-      dan tidak ditujukan bagi anak-anak di bawah usia 13 tahun.
-    </p>
-
-    <h2>8. Perubahan Kebijakan Privasi</h2>
-    <p>
-      Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu seiring perubahan fitur atau
-      peraturan yang berlaku. Setiap perubahan akan diperbarui pada halaman ini beserta tanggal
-      pembaruan terbarunya.
-    </p>
-
-    <h2>9. Kontak Developer &amp; Pengelola</h2>
-    <ul>
-      <li><strong>Nama Aplikasi:</strong> Kurir Kube</li>
-      <li><strong>Pengelola:</strong> Pabrik Es Kube Banyumas</li>
-      <li><strong>Alamat:</strong> Purwokerto, Kabupaten Banyumas, Jawa Tengah, Indonesia</li>
-      <li><strong>Email:</strong> <a href="mailto:adminkube@gmail.com">adminkube@gmail.com</a></li>
-      <li><strong>WhatsApp Admin:</strong> <a href="https://wa.me/6288232002514">+62 882-3200-2514</a></li>
-    </ul>
-
-    <footer>
-      &copy; 2026 Kube — Pabrik Es Kube Banyumas. Seluruh hak cipta dilindungi.
-    </footer>
   </main>
+
+  <script>
+    // Menandai bagian yang sedang dibaca di daftar isi
+    (function () {
+      var nav = document.querySelector('.isi');
+      var tautan = [].slice.call(nav.querySelectorAll('a'));
+      var bagian = tautan.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+      var aktif = -1, antre = false;
+      function perbarui() {
+        antre = false;
+        var i = 0, batas = Math.min(innerHeight * 0.35, 260);
+        bagian.forEach(function (s, n) { if (s.getBoundingClientRect().top <= batas) i = n; });
+        if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) i = bagian.length - 1;
+        if (i === aktif) return;
+        if (tautan[aktif]) tautan[aktif].removeAttribute('aria-current');
+        aktif = i;
+        tautan[i].setAttribute('aria-current', 'true');
+        if (nav.scrollWidth > nav.clientWidth) {
+          nav.scrollLeft = tautan[i].offsetLeft - (nav.clientWidth - tautan[i].offsetWidth) / 2;
+        }
+      }
+      function minta() { if (!antre) { antre = true; requestAnimationFrame(perbarui); } }
+      addEventListener('scroll', minta, { passive: true });
+      addEventListener('resize', minta);
+      perbarui();
+    })();
+  </script>
 </body>
 </html>
