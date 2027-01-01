@@ -282,7 +282,7 @@
           <li><strong>Kontak &amp; Domisili:</strong> <span>Nomor WhatsApp dan alamat tempat tinggal kurir.</span></li>
           <li><strong>Operasional Kendaraan:</strong> <span>Jenis kendaraan, nomor plat, kapasitas muatan (<code>vehicle_capacity</code>), wilayah kerja, dan status bertugas (<em>On-Duty / Off-Duty</em>).</span></li>
           <li><strong>Bukti Pengantaran &amp; Media:</strong> <span>Foto bukti serah terima barang (<em>Proof of Delivery</em> / PoD), foto bukti penerimaan uang tunai (COD / pelunasan tempo), nama penerima, catatan pengantaran, serta gambar avatar (dikonversi ke format <code>.svg</code> sebelum diunggah).</span></li>
-          <li><strong>Lokasi &amp; Navigasi:</strong> <span>Data koordinat tujuan pengantaran dan akses lokasi perangkat saat fitur peta/rute digunakan.</span></li>
+          <li><strong>Lokasi &amp; Navigasi:</strong> <span>Data koordinat tujuan pengantaran, serta lokasi perangkat saat layar Peta dibuka. Lokasi perangkat hanya diproses di HP kurir untuk menghitung jarak dan tidak dikirim ke server kami.</span></li>
           <li><strong>Data Keuangan &amp; Pencairan Komisi:</strong> <span>Catatan komisi pengantaran, riwayat saldo dompet, riwayat penarikan dana, serta detail rekening bank kurir (nama bank, nomor rekening, dan nama pemilik rekening).</span></li>
           <li><strong>Komunikasi &amp; Notifikasi:</strong> <span>Isi pesan chat operasional antara kurir dan admin/pelanggan serta riwayat notifikasi tugas dan sistem.</span></li>
         </ul>
@@ -293,7 +293,7 @@
         <ul class="rincian">
           <li><strong>Kamera (<code>CAMERA</code>):</strong> <span>Untuk memotret secara langsung bukti penyerahan es batu (PoD), bukti uang tunai COD, dan foto profil kurir.</span></li>
           <li><strong>Galeri / Pemilih Media:</strong> <span>Hanya saat kurir secara sukarela memilih gambar dari perangkat untuk diunggah sebagai bukti pengantaran atau foto profil.</span></li>
-          <li><strong>Lokasi:</strong> <span>Digunakan untuk menampilkan rute dan mengarahkan navigasi pengantaran ke alamat pelanggan.</span></li>
+          <li><strong>Lokasi:</strong> <span>Digunakan untuk menghitung jarak dari posisi kurir ke alamat pelanggan selama layar Peta terbuka. Izin diminta saat kurir menekan tombol &ldquo;Izinkan Lokasi&rdquo;, dan aplikasi tidak mengakses lokasi di latar belakang.</span></li>
           <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>):</strong> <span>Untuk mengirim peringatan tugas baru, perubahan metode pembayaran oleh konsumen, verifikasi rekening, serta status pencairan dana.</span></li>
         </ul>
       </section>
@@ -317,7 +317,6 @@
         </p>
         <ul class="rincian">
           <li><strong>Supabase:</strong> <span>Digunakan untuk autentikasi akun, database PostgreSQL, dan penyimpanan berkas foto bukti pengantaran serta foto profil.</span></li>
-          <li><strong>Penyedia Layanan Masuk (jika dipilih):</strong> <span>Google Sign-In atau Apple Sign-In untuk proses login.</span></li>
           <li><strong>Layanan Peta &amp; Navigasi:</strong> <span>Untuk menampilkan titik lokasi dan petunjuk arah menuju alamat pelanggan.</span></li>
           <li><strong>Layanan Notifikasi Android:</strong> <span>Untuk menampilkan pemberitahuan dan lencana jumlah notifikasi pada perangkat.</span></li>
         </ul>
@@ -338,8 +337,8 @@
         <div>
           Anda berhak meminta akses, perbaikan, atau <strong>penghapusan akun beserta seluruh data pribadi Anda</strong> kapan saja dengan cara:
           <ul class="poin">
-            <li>Membuka menu <strong>Profil &rarr; Kebijakan Privasi &amp; Data &rarr; Ajukan Penghapusan Akun</strong> di dalam aplikasi Kurir Kube, atau</li>
-            <li>Mengirim email ke <a href="mailto:adminkube@gmail.com?subject=Permintaan%20Hapus%20Akun%20Kurir%20Kube">adminkube@gmail.com</a> dengan subjek <strong>"Permintaan Hapus Akun Kurir Kube"</strong> sambil mencantumkan email terdaftar dan nama lengkap kurir.</li>
+            <li>Membuka menu <strong>Profil &rarr; Kebijakan Privasi &amp; Tentang &rarr; Ajukan Penghapusan Akun &amp; Data</strong> di dalam aplikasi Kurir Kube, atau</li>
+            <li>Mengirim email ke <a href="mailto:kube.official05@gmail.com?subject=Permintaan%20Hapus%20Akun%20Kurir%20Kube">kube.official05@gmail.com</a> dengan subjek <strong>"Permintaan Hapus Akun Kurir Kube"</strong> sambil mencantumkan email terdaftar dan nama lengkap kurir.</li>
           </ul>
           Permintaan penghapusan akan diverifikasi dan diproses oleh Admin maksimal dalam <strong>7 hari kerja</strong> (kecuali catatan transaksi keuangan yang wajib disimpan sementara untuk keperluan pembukuan dan audit).
         </div>
@@ -368,8 +367,8 @@
           <li><strong>Nama Aplikasi:</strong> <span>Kurir Kube</span></li>
           <li><strong>Pengelola:</strong> <span>Pabrik Es Kube Banyumas</span></li>
           <li><strong>Alamat:</strong> <span>Purwokerto, Kabupaten Banyumas, Jawa Tengah, Indonesia</span></li>
-          <li><strong>Email:</strong> <span><a href="mailto:adminkube@gmail.com">adminkube@gmail.com</a></span></li>
-          <li><strong>WhatsApp Admin:</strong> <span><a href="https://wa.me/6288232002514">+62 882-3200-2514</a></span></li>
+          <li><strong>Email:</strong> <span><a href="mailto:kube.official05@gmail.com">kube.official05@gmail.com</a></span></li>
+          <li><strong>WhatsApp Admin:</strong> <span><a href="https://wa.me/62895380040707">+62 895-3800-40707</a></span></li>
         </ul>
       </section>
 
